@@ -55,7 +55,7 @@ dependencies {
     implementation 'org.springframework.boot:spring-boot-starter'
     implementation 'org.telegram:telegrambots-springboot-longpolling-starter:10.3.0'
     implementation 'org.telegram:telegrambots-abilities:10.3.0'
-    implementation 'org.telegram:telegrambots-client:10.3.0'
+    implementation 'org.telegram:telegrambots-client:10.4.0'
     implementation 'org.springframework.boot:spring-boot-starter-data-jdbc'
     implementation 'org.springframework.boot:spring-boot-starter-liquibase'
     implementation 'org.springframework.ai:spring-ai-starter-model-openai'
